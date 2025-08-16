@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+    <div class="nav-container">
+        <h2 class="logo">Landing Page</h2>
+        <ul class="nav-links" id="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#features">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+        </div>
+    </div>
+    </nav>
+
+    <section class="hero" id="hero" data-aos="zoom-in">
+        <div class="intro">
+            <div class="text">
+                <h1>Large Headline</h1>
+                <h2>Subtitle</h2>
+            </div>
+            <button class="CTA">CTA</button>
+            <img src="img/logo1.jpeg" alt="image">
+        </div>
+    </section>
+
+    <section class="about" id="about" data-aos="zoom-in" data-aos-delay="200">
+        <div class="about-info" id="about-info">
+            <h3>About Us</h3>
+            <p>We are a team of Web Developers focused on building cool and responsive websites.</p>
+            <img src="img/logo2.jpeg" alt="image">
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="feature-grid">
+            <div class="card" data-aos="fade-right">
+                <img src="img/p1.jpeg" alt="">
+                <h4>Portfolio Homepage</h4>
+                <p>Built a simple personal portfolio website</p>
+                <a href="">Github Link</a>
+            </div>
+            <div class="card" data-aos="fade-up">
+                <img src="img/p2.jpeg" alt="">
+                <h4>Weather App</h4>
+                <p>A basic weather app using JavaScript and OpenWeather API.</p>
+                <a href="">Github Link</a>
+            </div>
+            <div class="card" data-aos="fade-left">
+                <img src="img/p3.jpeg" alt="">
+                <h4>To-Do List</h4>
+                <p>Responsive to-do list app with local storage and task filters.</p>
+                <a href="">Github Link</a>
+            </div>
+            <div class="card" data-aos="fade-right">
+                <img src="img/p4.jpg" alt="">
+                <h4>Data Analytics</h4>
+                <p>Analysis on everyday data.</p>
+                <a href="">Github Link</a>
+            </div>
+            <div class="card" data-aos="fade-up">
+                <img src="img/p5.jpg" alt="">
+                <h4>AI Models</h4>
+                <p>Fully automated assistant bot.</p>
+                <a href="">Github Link</a>
+            </div>
+            <div class="card" data-aos="fade-left">
+                <img src="img/p6.jpg" alt="">
+                <h4>Web Design</h4>
+                <p>Responsive Web Templates.</p>
+                <a href="">Github Link</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-info">
+            <p><i class="fas fa-envelope"></i> youremail@example.com</p>
+            <p><i class="fab fa-github"></i> <a href="https://github.com/yourusername" target="_blank">GitHub Profile</a></p>
+        </div>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+
+    <footer class="testimonials" id="testimonials" data-aos="zoom-in" data-aos-delay="300">
+        <h2>What Our Clients Say</h2>
+        <div class="testimonial-scroll">
+        <div class="testimonial">
+            <p>"These developers are amazing! Our site is better than ever."</p>
+            <h4>- Sarah K.</h4>
+        </div>
+        <div class="testimonial">
+            <p>"Fast, professional, and reliable service. Highly recommended."</p>
+            <h4>- James T.</h4>
+        </div>
+        <div class="testimonial">
+            <p>"Our company website now loads twice as fast and looks stunning!"</p>
+            <h4>- Emily R.</h4>
+        </div>
+        </div>
+    </footer>
+    <button class="dark" id="dark">Change Mode</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
